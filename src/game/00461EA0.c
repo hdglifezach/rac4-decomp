@@ -1,5 +1,5 @@
-/* Not matching yet: BYTES 0/476, exact only with inline asm (plzcw), which matched C may not use (tools/check_func.py func_00461EA0). Not part of the build. */
 #include "common.h"
+#include "vu0.h"
 
 typedef struct TexImage {
     s32 pad0[2];
@@ -12,22 +12,14 @@ typedef struct TexImage {
 
 extern void func_00138E08(void *, s16, s16, s16, s32, s32, s16, s16);
 extern void func_00126E20(s32);
-extern void func_00139130(void *, void *);
-extern void func_00131A08(s32, s32);
+extern int func_00139130(u64 *p1, u64 *p2);
+extern s32 func_00131A08(s32, s32);
 
-/* plzcw (R5900 MMI): leading sign bits minus one, so 30 - n is floor(log2(x)) for x > 0. No C form
- * gives retail's bare plzcw: SN's __builtin_plzcw works on 128-bit values and adds por copies and a
- * sign extension. */
-static inline s32 lead_sign_bits(s32 x)
-{
-    s32 r;
-    __asm__("plzcw %0, %1" : "=r"(r) : "r"(x));
-    return r;
-}
-
+/* Uploads each CLUT and image of a texture bundle to GS memory, writes one packed TEX0 word per image
+ * to out and returns the next free texture base. */
 s32 func_00461EA0(s32 tbp, s32 cbp, s32 *bundle, s32 *countp, u64 *out)
 {
-    u8 gs[0x60];
+    u64 gs[12];
     s32 *offp = bundle;
     s32 i;
 
@@ -43,18 +35,18 @@ s32 func_00461EA0(s32 tbp, s32 cbp, s32 *bundle, s32 *countp, u64 *out)
         func_00138E08(gs, cbp8, 1, 0, 0, 0, 16, 16);
         func_00126E20(0);
         tbp8 = tbp >> 8;
-        func_00139130(gs, clut);
+        func_00139130(gs, (u64 *)clut);
         cbp += 0x400;
         offp++;
         func_00131A08(0, 0);
         tbw = img->width >> 6;
-        lw = 30 - lead_sign_bits(img->width);
+        lw = 30 - plzcw_asm(img->width);
         if (tbw <= 0) {
             tbw = 1;
         }
         func_00138E08(gs, tbp8, tbw, 0x1B, 0, 0, img->width, img->height);
         func_00126E20(0);
-        func_00139130(gs, img->pixels);
+        func_00139130(gs, (u64 *)img->pixels);
         func_00131A08(0, 0);
         out[i] = (u64)tbp8 | ((u64)tbw << 14) | ((u64)0x1B << 20) | ((u64)lw << 26) | ((u64)lw << 30)
                | ((u64)1 << 34) | ((u64)cbp8 << 37) | ((u64)4 << 61);

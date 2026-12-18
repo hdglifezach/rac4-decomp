@@ -1,5 +1,6 @@
-/* Not matching yet: BYTES 0/284, exact only with inline asm (plzcw), which matched C may not use (tools/check_func.py func_00461570). Not part of the build. */
+/* Adapted from the exact PAL src/pal/game/00461DB0.c, with the NTSC-U sprite and copy bindings. */
 #include "common.h"
+#include "vu0.h"
 
 typedef struct SpritePack {
     s32 count;
@@ -18,18 +19,10 @@ extern u8 D_00270B70[];
 extern u8 *D_00270918[];
 extern SpriteCoord D_002702C0[];
 extern s32 D_002214F4;
-extern void func_00453718(void *, void *, s32);
+extern void func_00453718(void *, const void *, s32);
 
-/* plzcw (R5900 MMI): leading sign bits minus one, so 30 - n is floor(log2(x)) for x > 0. No C form
- * gives retail's bare plzcw: SN's __builtin_plzcw works on 128-bit values and adds por copies and a
- * sign extension. */
-static inline s32 lead_sign_bits(s32 x)
-{
-    s32 r;
-    __asm__("plzcw %0, %1" : "=r"(r) : "r"(x));
-    return r;
-}
-
+/* Rebases the sprite offsets of pack onto D_00270B70, copies its data there, then fills n (u, v) pairs
+ * from src: u = ((base + x) << 4) + y, v = ((base + z) << 4) + floor(log2(w)). */
 void func_00461570(SpritePack *pack, s32 base, s32 *src, s32 n)
 {
     s32 *offs = pack->offsets;
@@ -54,7 +47,7 @@ void func_00461570(SpritePack *pack, s32 base, s32 *src, s32 n)
 
         D_002702C0[D_002214F4].u = ((base + x) << 4) + y;
         {
-            s32 lw = 30 - lead_sign_bits(w);
+            s32 lw = 30 - plzcw_asm(w);
             D_002702C0[D_002214F4].v = ((base + z) << 4) + lw;
         }
     }

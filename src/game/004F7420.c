@@ -1,21 +1,13 @@
-/* Not matching yet: BYTES 0/924, exact only with inline asm (plzcw), which matched C may not use (tools/check_func.py func_004F7420). Not part of the build. */
 /* cflags: -mno-split-addresses */
+#include "common.h"
+#include "vu0.h"
 #include "pal/command_buffer.h"
 
 extern char D_00003E90[];
 
 extern void func_004F6750(PalCommandCursor *, s32 *, s32, s32, s32, s32, s32, s32, s32, s32, s32);
 
-/* plzcw (R5900 MMI): leading sign bits minus one, so 30 - n is floor(log2(x)) for x > 0. No C form
- * gives retail's bare plzcw: SN's __builtin_plzcw works on 128-bit values and adds por copies and a
- * sign extension. */
-static inline s32 lead_sign_bits(s32 x)
-{
-    s32 r;
-    __asm__("plzcw %0, %1" : "=r"(r) : "r"(x));
-    return r;
-}
-
+/* Raises width and height to at least 64, takes their log2 with plzcw, emits two GIF packets and calls func_004F6750 after each. */
 void func_004F7420(PalCommandCursor *p, s32 *n, s32 tbp, s32 width, s32 height, s32 fbp)
 {
     u64 **q = &p->pairs;
@@ -30,14 +22,14 @@ void func_004F7420(PalCommandCursor *p, s32 *n, s32 tbp, s32 width, s32 height, 
     }
 
     if (width & (width - 1)) {
-        log_w = 31 - lead_sign_bits(width);
+        log_w = 31 - plzcw_asm(width);
     } else {
-        log_w = 30 - lead_sign_bits(width);
+        log_w = 30 - plzcw_asm(width);
     }
     if (height & (height - 1)) {
-        log_h = 31 - lead_sign_bits(height);
+        log_h = 31 - plzcw_asm(height);
     } else {
-        log_h = 30 - lead_sign_bits(height);
+        log_h = 30 - plzcw_asm(height);
     }
     *(*q)++ = (u64)(*n | 0x64078000) << 32;
     *(*q)++ = 0x118B400000008006ULL;
