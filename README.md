@@ -1,3 +1,10 @@
+> **This is a working fork of [OpenRAC/rac4-decomp](https://git.openrac.dev/OpenRAC/rac4-decomp), not a separate project.**
+> It exists so our team can keep matching functions without waiting on reservations and merges. All of this work is
+> for the OpenRAC Ratchet: Deadlocked decomp: we pull upstream `main` in every day and send our matches back upstream
+> as pull requests. For the real project, its docs, rules and progress, go to
+> **[git.openrac.dev/OpenRAC/rac4-decomp](https://git.openrac.dev/OpenRAC/rac4-decomp)**.
+> Same license as upstream (GPL-3.0); credit for the project belongs to the OpenRAC contributors.
+
 <p align="center">
   <a href="https://openrac.dev/">
     <picture>
