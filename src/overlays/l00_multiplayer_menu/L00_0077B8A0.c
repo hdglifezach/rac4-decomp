@@ -8,8 +8,7 @@
 extern u8 D_172160[];
 
 /* Returns the first tier whose threshold is above value, capped at ten. */
-s32 func_L00_0077B8A0(f32 value)
-{
+s32 func_L00_0077B8A0(f32 value) {
     s32 i = 0;
     u8 *base = D_172160;
     s16 *threshold = (s16 *)(base + 0x15F0);
