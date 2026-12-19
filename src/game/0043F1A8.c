@@ -18,10 +18,10 @@ typedef struct {
     vu0_q matrix[3];
 } Object;
 
-extern vu0_q D_0023EB70;
+extern vu0_q D_00239770;
 extern s32 func_004420A0(vu0_q *point, s32 kind, s32 mode, f32 range);
 
-// Moves the object so that its target's world point lands on D_0023EB70, if func_004420A0 accepts that point.
+// Moves the object so that its target's world point lands on D_00239770, if func_004420A0 accepts that point.
 s32 func_0043F1A8(Object *obj)
 {
     vu0_q world;
@@ -41,8 +41,8 @@ s32 func_0043F1A8(Object *obj)
             "sqc2 $vf1, %1"
             : "+&j"(x), "=m"(world) : "j"(t->point), "r"(obj->matrix), "m"(obj->position), "m"(obj->matrix[1]), "m"(obj->matrix[2]) : "vf1", "vf4", "memory");
     if (func_004420A0(&world, 2, t->mode, ((f32 *)&t->point)[3])) {
-        /* position += D_0023EB70 - world (xyz) */
-        obj->position = vu0_add_xyz(obj->position, vu0_sub_xyz(D_0023EB70, world));
+        /* position += D_00239770 - world (xyz) */
+        obj->position = vu0_add_xyz(obj->position, vu0_sub_xyz(D_00239770, world));
         return 1;
     }
     return 0;
