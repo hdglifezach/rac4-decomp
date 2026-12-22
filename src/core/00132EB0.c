@@ -1,7 +1,7 @@
 /* cflags: @ee29-01 -O2 -G2 -fno-builtin -Wa,-G0 */
 #include "common.h"
 
-/* Adapted from newlib 2000-02-17, newlib/libm/math/ef_asin.c; __ieee754_asinf for PAL. */
+/* Adapted from newlib 2000-02-17, newlib/libm/math/ef_asin.c; __ieee754_asinf. */
 /* ef_asin.c -- float version of e_asin.c.
  * Conversion to float by Ian Lance Taylor, Cygnus Support, ian@cygnus.com.
  */
