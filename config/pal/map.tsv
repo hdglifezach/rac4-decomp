@@ -5530,6 +5530,7 @@ func_00522A30	src/game/00522A30.c	match	func_00523C28	main:.text:00523C28:196,fr
 func_00522AF8	src/game/00522AF8.c	match	func_00523CF0	main:.text:00523CF0:252,frontbin:.text:005235F0:252	100.00
 func_00522BF8	src/game/00522BF8.c	match	func_00523DF0	main:.text:00523DF0:116,frontbin:.text:005236F0:116	100.00
 func_00522C70	src/game/00522C70.c	differs	-	-	0.00
+func_00522D00	src/game/00522D00.c	differs	-	-	0.00
 func_00522E18	src/game/00522E18.c	match	func_00524010	main:.text:00524010:24,frontbin:.text:00523910:24	100.00
 func_005230A8	src/pal/game/005230A8.c	match	func_005230A8	main:.text:005230A8:612,frontbin:.text:005229A8:612	100.00
 func_00523208	src/game/00523208.c	match	func_005285E8	main:.text:005285E8:8,frontbin:.text:00527EE8:8	100.00
@@ -7308,6 +7309,7 @@ func_01EE8010	src/net/01EE8010.c	match	func_01EE8010	main:net.text:01EE8010:52	1
 func_01EE8044	src/net/01EE8044.c	match	func_01EE8044	main:net.text:01EE8044:76	100.00
 func_01EE8090	src/net/01EE8090.c	match	func_01EE8090	main:net.text:01EE8090:208	100.00
 func_01EE8160	src/net/01EE8160.c	match	func_01EE8160	main:net.text:01EE8160:192	100.00
+func_01EE8220	src/net/01EE8220.c	match	func_01EE8220	main:net.text:01EE8220:440	100.00
 func_01EE90EC	src/pal/net/01EE90EC.c	match	func_01EE90EC	main:net.text:01EE90EC:160	100.00
 func_01EE918C	src/net/01EE918C.c	match	func_01EE918C	main:net.text:01EE918C:84	100.00
 func_01EE91E0	src/net/01EE91E0.c	match	func_01EE91E0	main:net.text:01EE91E0:144	100.00
@@ -7394,8 +7396,10 @@ func_01EECCDC	src/net/01EECCDC.c	match	func_01EECCDC	main:net.text:01EECCDC:8	10
 func_01EECCE4	src/net/01EECCE4.c	match	func_01EECCE4	main:net.text:01EECCE4:8	100.00
 func_01EECCEC	src/net/01EECCEC.c	match	func_01EECCEC	main:net.text:01EECCEC:8	100.00
 func_01EECCF4	src/net/01EECCF4.c	match	func_01EECCF4	main:net.text:01EECCF4:68	100.00
+func_01EECD38	src/net/01EECD38.c	match	func_01EECD38	main:net.text:01EECD38:468	100.00
 func_01EECF0C	src/net/01EECF0C.c	match	func_01EECF0C	main:net.text:01EECF0C:428	100.00
 func_01EECF0C__pal	src/pal/net/01EECF0C.c	match	func_01EECF0C	main:net.text:01EECF0C:428	100.00
+func_01EED0B8	src/net/01EED0B8.c	match	func_01EED0B8	main:net.text:01EED0B8:436	100.00
 func_01EED26C	src/net/01EED26C.c	match	func_01EED26C	main:net.text:01EED26C:576	100.00
 func_01EED26C__pal	src/pal/net/01EED26C.c	match	func_01EED26C	main:net.text:01EED26C:576	100.00
 func_01EED4AC	src/net/01EED4AC.c	match	func_01EED4AC	main:net.text:01EED4AC:8	100.00
@@ -7776,6 +7780,7 @@ func_01EFC550	src/net/01EFC550.c	match	func_01EFC550	main:net.text:01EFC550:72	1
 func_01EFC598	src/net/01EFC598.c	match	func_01EFC598	main:net.text:01EFC598:188	100.00
 func_01EFC654	src/net/01EFC654.c	match	func_01EFC654	main:net.text:01EFC654:352	100.00
 func_01EFC7B4	src/net/01EFC7B4.c	match	func_01EFC7B4	main:net.text:01EFC7B4:96	100.00
+func_01EFC814	src/net/01EFC814.c	match	func_01EFC814	main:net.text:01EFC814:384	100.00
 func_01EFCA14	src/net/01EFCA14.c	match	func_01EFCA14	main:net.text:01EFCA14:308	100.00
 func_01EFCB48	src/net/01EFCB48.c	match	func_01EFCB48	main:net.text:01EFCB48:60	100.00
 func_01EFCB84	src/net/01EFCB84.c	match	func_01EFCB84	main:net.text:01EFCB84:24	100.00
@@ -8029,7 +8034,9 @@ func_01F070D0	src/net/01F070D0.c	match	func_01F070D0	main:net.text:01F070D0:48	1
 func_01F07100	src/net/01F07100.c	match	func_01F07100	main:net.text:01F07100:84	100.00
 func_01F07154	src/net/01F07154.c	match	func_01F07154	main:net.text:01F07154:28	100.00
 func_01F07170	src/net/01F07170.c	match	func_01F07170	main:net.text:01F07170:40	100.00
+func_01F072C8	src/net/01F072C8.c	match	func_01F072C8	main:net.text:01F072C8:56	100.00
 func_01F07300	src/net/01F07300.c	match	func_01F07300	main:net.text:01F07300:32	100.00
+func_01F073AC	src/net/01F073AC.c	match	func_01F073AC	main:net.text:01F073AC:172	100.00
 func_01F07458	src/net/01F07458.c	match	func_01F07458	main:net.text:01F07458:116	100.00
 func_01F074FC	src/net/01F074FC.c	match	func_01F074FC	main:net.text:01F074FC:88	100.00
 func_01F07554	src/net/01F07554.c	match	func_01F07554	main:net.text:01F07554:124	100.00
@@ -12515,6 +12522,7 @@ func_L00_00749408	src/overlays/l00_multiplayer_menu/L00_00749408.c	match	func_L0
 func_L00_00749458	src/overlays/l00_multiplayer_menu/L00_00749458.c	match	func_L00_0074E088	level_00:.text:0074E088:336	100.00
 func_L00_007495A8	src/overlays/l00_multiplayer_menu/L00_007495A8.c	match	func_L00_0074E1D8	level_00:.text:0074E1D8:536	100.00
 func_L00_007496B0	src/pal/overlays/l00_multiplayer_menu/L00_007496B0.c	match	func_L00_007496B0	level_00:.text:007496B0:268	100.00
+func_L00_007497C0	src/overlays/l00_multiplayer_menu/L00_007497C0.c	match	func_L00_0074E3F0	level_00:.text:0074E3F0:2012	100.00
 func_L00_007497C8	src/pal/overlays/l00_multiplayer_menu/L00_007497C8.c	match	func_L00_007497C8	level_00:.text:007497C8:1612	100.00
 func_L00_00749F88	src/pal/overlays/l00_multiplayer_menu/L00_00749F88.c	match	func_L00_00749F88	level_00:.text:00749F88:320	100.00
 func_L00_00749FB8	src/overlays/l00_multiplayer_menu/L00_00749FB8.c	match	func_L00_0074EBE8	level_00:.text:0074EBE8:712	100.00
@@ -16987,7 +16995,6 @@ func_0050E438	nonmatching/game/func_0050E438.c	none	-	-	0.00
 func_005133C8	nonmatching/game/func_005133C8.c	near	func_00514498	main:.text:00514498:412	97.57
 func_0051AE28	nonmatching/game/func_0051AE28.c	near	func_0051BFA8	main:.text:0051BFA8:196	98.47
 func_00522928	nonmatching/game/func_00522928.c	near	func_00523B20	main:.text:00523B20:120	40.83
-func_00522D00	nonmatching/game/func_00522D00.c	near	func_00523EF8	main:.text:00523EF8:276	0.00
 func_00526090	nonmatching/game/func_00526090.c	near	func_00527288	main:.text:00527288:848	92.45
 func_00527458	nonmatching/game/func_00527458.c	near	func_L00_006D7310	level_00:.text:006D7310:40	0.00
 func_00548A18	nonmatching/game/func_00548A18.c	near	func_00549F80	main:.text:00549F80:232	0.00
@@ -17021,7 +17028,6 @@ func_01EDB108	nonmatching/net/func_01EDB108.c	near	func_01EDB108	main:net.text:0
 func_01EE5BD0	nonmatching/net/func_01EE5BD0.c	near	func_01EE5BD0	main:net.text:01EE5BD0:288	79.51
 func_01EE73DC	nonmatching/net/func_01EE73DC.c	near	func_01EE73DC	main:net.text:01EE73DC:276	0.00
 func_01EEBC70	nonmatching/net/func_01EEBC70.c	near	func_01EEBC70	main:net.text:01EEBC70:192	85.94
-func_01EECD38	nonmatching/net/func_01EECD38.c	near	func_01EECD38	main:net.text:01EECD38:468	0.00
 func_01EF2244	nonmatching/net/func_01EF2244.c	near	func_01EF2244	main:net.text:01EF2244:280	0.00
 func_01EF4E64	nonmatching/net/func_01EF4E64.c	near	func_01EF4E64	main:net.text:01EF4E64:76	89.47
 func_01EFA2C8	nonmatching/net/func_01EFA2C8.c	near	func_01EFA2C8	main:net.text:01EFA2C8:160	89.38
@@ -17033,8 +17039,6 @@ func_01F04538	nonmatching/net/func_01F04538.c	near	func_01F04538	main:net.text:0
 func_01F04C40	nonmatching/net/func_01F04C40.c	near	func_01F04C40	main:net.text:01F04C40:52	0.00
 func_01F05F30	nonmatching/net/func_01F05F30.c	near	func_01F05F30	main:net.text:01F05F30:188	95.74
 func_01F0682C	nonmatching/net/func_01F0682C.c	near	func_01F0682C	main:net.text:01F0682C:348	35.92
-func_01F072C8	nonmatching/net/func_01F072C8.c	near	func_01F072C8	main:net.text:01F072C8:56	7.69
-func_01F073AC	nonmatching/net/func_01F073AC.c	near	func_01F073AC	main:net.text:01F073AC:172	0.00
 func_01F088D0	nonmatching/net/func_01F088D0.c	near	func_01F088D0	main:net.text:01F088D0:708	0.00
 func_01F0BCC8	nonmatching/net/func_01F0BCC8.c	near	func_01F0BCC8	main:net.text:01F0BCC8:260	97.69
 func_L00_00516990	nonmatching/l00_multiplayer_menu/func_L00_00516990.c	near	func_L00_00516E90	level_00:.text:00516E90:284	0.00
