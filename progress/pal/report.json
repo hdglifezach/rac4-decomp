@@ -1,13 +1,13 @@
 {
  "version": 2,
  "measures": {
-  "fuzzy_match_percent": 44.40907,
+  "fuzzy_match_percent": 44.659406,
   "total_code": "5771440",
-  "matched_code": "2544876",
-  "matched_code_percent": 44.094299,
-  "total_functions": 18760,
-  "matched_functions": 13758,
-  "matched_functions_percent": 73.336887,
+  "matched_code": "2559324",
+  "matched_code_percent": 44.344635,
+  "total_functions": 18759,
+  "matched_functions": 13763,
+  "matched_functions_percent": 73.36745,
   "complete_code": "1255264",
   "complete_code_percent": 21.749581,
   "total_units": 7088,
@@ -137,13 +137,13 @@
    "id": "level_code",
    "name": "Level code",
    "measures": {
-    "fuzzy_match_percent": 36.280837,
+    "fuzzy_match_percent": 36.685172,
     "total_code": "3573272",
-    "matched_code": "1289612",
-    "matched_code_percent": 36.090508,
-    "total_functions": 9524,
-    "matched_functions": 6644,
-    "matched_functions_percent": 69.760605,
+    "matched_code": "1304060",
+    "matched_code_percent": 36.494843,
+    "total_functions": 9523,
+    "matched_functions": 6649,
+    "matched_functions_percent": 69.820435,
     "complete_code": "0",
     "complete_code_percent": 0.0,
     "total_units": 15,
@@ -154,13 +154,13 @@
    "id": "common",
    "name": "Shared level code",
    "measures": {
-    "fuzzy_match_percent": 24.359284,
+    "fuzzy_match_percent": 24.435341,
     "total_code": "1993244",
-    "matched_code": "482092",
-    "matched_code_percent": 24.186301,
+    "matched_code": "483608",
+    "matched_code_percent": 24.262358,
     "total_functions": 5073,
-    "matched_functions": 3137,
-    "matched_functions_percent": 61.837177,
+    "matched_functions": 3138,
+    "matched_functions_percent": 61.856889,
     "complete_code": "0",
     "complete_code_percent": 0.0,
     "total_units": 1,
@@ -171,13 +171,13 @@
    "id": "levels",
    "name": "Level-specific code",
    "measures": {
-    "fuzzy_match_percent": 51.320167,
+    "fuzzy_match_percent": 52.138633,
     "total_code": "1580028",
-    "matched_code": "807520",
-    "matched_code_percent": 51.107955,
-    "total_functions": 4451,
-    "matched_functions": 3507,
-    "matched_functions_percent": 78.791283,
+    "matched_code": "820452",
+    "matched_code_percent": 51.926422,
+    "total_functions": 4450,
+    "matched_functions": 3511,
+    "matched_functions_percent": 78.898876,
     "complete_code": "0",
     "complete_code_percent": 0.0,
     "total_units": 14,
@@ -188,13 +188,13 @@
    "id": "level_00",
    "name": "Level 00: Multiplayer Menu",
    "measures": {
-    "fuzzy_match_percent": 69.881377,
+    "fuzzy_match_percent": 70.518623,
     "total_code": "924604",
-    "matched_code": "643024",
-    "matched_code_percent": 69.545881,
-    "total_functions": 3204,
-    "matched_functions": 2726,
-    "matched_functions_percent": 85.081149,
+    "matched_code": "648916",
+    "matched_code_percent": 70.183127,
+    "total_functions": 3203,
+    "matched_functions": 2727,
+    "matched_functions_percent": 85.138932,
     "complete_code": "0",
     "complete_code_percent": 0.0,
     "total_units": 1,
@@ -409,13 +409,13 @@
    "id": "level_41",
    "name": "Level 41: Battledome Tower (all 22 multiplayer maps)",
    "measures": {
-    "fuzzy_match_percent": 31.079723,
+    "fuzzy_match_percent": 36.121691,
     "total_code": "139628",
-    "matched_code": "43300",
-    "matched_code_percent": 31.010972,
+    "matched_code": "50340",
+    "matched_code_percent": 36.052941,
     "total_functions": 373,
-    "matched_functions": 259,
-    "matched_functions_percent": 69.436997,
+    "matched_functions": 262,
+    "matched_functions_percent": 70.241287,
     "complete_code": "0",
     "complete_code_percent": 0.0,
     "total_units": 1,
@@ -267451,13 +267451,13 @@
   {
    "name": "Shared level code",
    "measures": {
-    "fuzzy_match_percent": 24.359284,
+    "fuzzy_match_percent": 24.435341,
     "total_code": "1993244",
-    "matched_code": "482092",
-    "matched_code_percent": 24.186301,
+    "matched_code": "483608",
+    "matched_code_percent": 24.262358,
     "total_functions": 5073,
-    "matched_functions": 3137,
-    "matched_functions_percent": 61.837177,
+    "matched_functions": 3138,
+    "matched_functions_percent": 61.856889,
     "complete_code": "0",
     "complete_code_percent": 0.0,
     "total_units": 1,
@@ -295043,7 +295043,7 @@
     {
      "name": "func_L00_005AEE50",
      "size": "1516",
-     "fuzzy_match_percent": 0.0,
+     "fuzzy_match_percent": 100.0,
      "address": "2003952",
      "metadata": {
       "virtual_address": "5959248"
@@ -313134,13 +313134,13 @@
   {
    "name": "Level 00: Multiplayer Menu",
    "measures": {
-    "fuzzy_match_percent": 69.881377,
+    "fuzzy_match_percent": 70.518623,
     "total_code": "924604",
-    "matched_code": "643024",
-    "matched_code_percent": 69.545881,
-    "total_functions": 3204,
-    "matched_functions": 2726,
-    "matched_functions_percent": 85.081149,
+    "matched_code": "648916",
+    "matched_code_percent": 70.183127,
+    "total_functions": 3203,
+    "matched_functions": 2727,
+    "matched_functions_percent": 85.138932,
     "complete_code": "0",
     "complete_code_percent": 0.0,
     "total_units": 1,
@@ -334299,20 +334299,11 @@
     },
     {
      "name": "func_L00_0073C188",
-     "size": "2912",
-     "fuzzy_match_percent": 0.0,
+     "size": "5892",
+     "fuzzy_match_percent": 100.0,
      "address": "2411912",
      "metadata": {
       "virtual_address": "7586184"
-     }
-    },
-    {
-     "name": "func_L00_0073CCE8",
-     "size": "2980",
-     "fuzzy_match_percent": 0.0,
-     "address": "2414824",
-     "metadata": {
-      "virtual_address": "7589096"
      }
     },
     {
@@ -350187,13 +350178,13 @@
   {
    "name": "Level 41: Battledome Tower (all 22 multiplayer maps)",
    "measures": {
-    "fuzzy_match_percent": 31.079723,
+    "fuzzy_match_percent": 36.121691,
     "total_code": "139628",
-    "matched_code": "43300",
-    "matched_code_percent": 31.010972,
+    "matched_code": "50340",
+    "matched_code_percent": 36.052941,
     "total_functions": 373,
-    "matched_functions": 259,
-    "matched_functions_percent": 69.436997,
+    "matched_functions": 262,
+    "matched_functions_percent": 70.241287,
     "complete_code": "0",
     "complete_code_percent": 0.0,
     "total_units": 1,
@@ -351166,7 +351157,7 @@
     {
      "name": "func_L41_004103A0",
      "size": "2188",
-     "fuzzy_match_percent": 0.0,
+     "fuzzy_match_percent": 100.0,
      "address": "345328",
      "metadata": {
       "virtual_address": "4260768"
@@ -351175,7 +351166,7 @@
     {
      "name": "func_L41_00410C30",
      "size": "2212",
-     "fuzzy_match_percent": 0.0,
+     "fuzzy_match_percent": 100.0,
      "address": "347520",
      "metadata": {
       "virtual_address": "4262960"
@@ -351184,7 +351175,7 @@
     {
      "name": "func_L41_004114D8",
      "size": "2640",
-     "fuzzy_match_percent": 0.0,
+     "fuzzy_match_percent": 100.0,
      "address": "349736",
      "metadata": {
       "virtual_address": "4265176"
