@@ -1,24 +1,24 @@
-/* Not matching yet: BYTES 65/472 (tools/try_func.py func_004DCCB8 --diff). Not part of the build. */
 #include "common.h"
+/* Packet indexing follows rac3-decomp func_003D13E8, src/boot_elf/text/3D13E8.c at d1b82739587f. */
 
 extern void func_004E7990(s32 reg, u64 value, s32 retained_mode);
 extern s32 D_001D3F40[];
 extern s16 D_00206A40[];
 extern u8 *D_00221E20;
 
-void func_004DCCB8(void)
-{
+void func_004DCCB8(void) {
     s32 n;
     s32 w;
     s32 x;
-    s32 y;
-    s32 d;
+    s32 k;
     s32 i;
-    s32 c;
-    u64 lo;
-    u64 hi;
+    s32 top;
+    s32 bottom;
+    s32 screenX;
+    s32 screenY;
+    s32 halfWidth;
+    s32 halfHeight;
     u64 *q;
-    u64 *r;
     u8 *p;
 
     n = D_001D3F40[0] >> 5;
@@ -41,18 +41,19 @@ void func_004DCCB8(void)
     q[7] = 0x80808080;
     q[8] = (u64)(n | 0x8000) | 0x2400000000000000ULL;
     q[9] = 0x44;
-    c = 0x8000;
-    x = D_001D3F40[2] * 16 + c - D_00206A40[0xA8] * 8 - D_001D3F40[0] * 8;
-    y = D_001D3F40[3] * 16 + c - D_00206A40[0xA9] * 8;
-    d = D_001D3F40[1] * 8;
-    hi = y + d;
-    lo = y - d;
+    screenX = (0x8000 - (D_00206A40[0xA8] << 3)) + (D_001D3F40[2] << 4);
+    screenY = (0x8000 - (D_00206A40[0xA9] << 3)) + (D_001D3F40[3] << 4);
+    halfWidth = D_001D3F40[0] << 3;
+    halfHeight = D_001D3F40[1] << 3;
+    x = screenX - halfWidth;
+    top = screenY - halfHeight;
+    bottom = screenY + halfHeight;
     i = 0;
-    if (n > 0) {
-        r = (u64 *)(p + 0x60);
+    if (i < n) {
+        k = 10;
         do {
-            *r++ = (x + i * 0x200) | (lo << 16);
-            *r++ = (x + i * 0x200 + 0x200) | (hi << 16);
+            q[k++] = (x + i * 0x200) | ((u64)(s64)top << 16);
+            q[k++] = (x + i * 0x200 + 0x200) | ((u64)(s64)bottom << 16);
             i++;
         } while (i < n);
     }

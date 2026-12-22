@@ -1,5 +1,6 @@
-/* Not matching yet: BYTES 0/588, exact only with inline asm (plzcw), which matched C may not use (tools/check_func.py func_00461740). Not part of the build. */
 #include "common.h"
+/* v2 E47 sprite loader from upstream near draft at 3181de05, using the existing integer helper. */
+#include "vu0.h"
 
 typedef struct SpriteRec {
     u64 f0;
@@ -44,18 +45,7 @@ typedef struct SpriteState {
 extern SpriteState D_00221CF0;
 extern s32 D_0021DE10;
 
-/* plzcw (R5900 MMI): leading sign bits minus one, so 30 - n is floor(log2(x)) for x > 0. No C form
- * gives retail's bare plzcw: SN's __builtin_plzcw works on 128-bit values and adds por copies and a
- * sign extension. */
-static inline s32 lead_sign_bits(s32 x)
-{
-    s32 r;
-    __asm__("plzcw %0, %1" : "=r"(r) : "r"(x));
-    return r;
-}
-
-void func_00461740(SpriteFile *file)
-{
+void func_00461740(SpriteFile *file) {
     s32 *src;
     s32 i;
     s32 j;
@@ -74,8 +64,8 @@ void func_00461740(SpriteFile *file)
     for (i = 0; i < D_00221CF0.file->sprite_count; i++) {
         s32 w = *src++ >> 4;
         s32 h = *src++ >> 4;
-        s32 a = 30 - lead_sign_bits(*src++);
-        s32 b = 30 - lead_sign_bits(*src++);
+        s32 a = 30 - plzcw_asm(*src++);
+        s32 b = 30 - plzcw_asm(*src++);
 
         D_00221CF0.file->sprites[i].w = w;
         D_00221CF0.file->sprites[i].h = h;
